@@ -1,1 +1,1 @@
-# South-Indian-Wedding-Jewellery
+PARINAYA JEWELLERS
